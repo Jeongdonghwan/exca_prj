@@ -1,0 +1,6491 @@
+[
+ {
+  "keyword": "포크레인",
+  "volume": 11900,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기",
+  "volume": 6900,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기",
+  "volume": 6480,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니포크레인",
+  "volume": 5300,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경수",
+  "volume": 5020,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거",
+  "volume": 4460,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "우수관",
+  "volume": 3420,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기",
+  "volume": 2780,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조화나무",
+  "volume": 2410,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "우수관커버",
+  "volume": 2290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "토목",
+  "volume": 2140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "폐업철거지원금",
+  "volume": 1950,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인조나무",
+  "volume": 1800,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배수로",
+  "volume": 1780,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인가격",
+  "volume": 1680,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "017",
+  "volume": 1580,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조청소",
+  "volume": 1520,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "브레이커",
+  "volume": 1480,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "석축",
+  "volume": 1390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "에어컨철거비용",
+  "volume": 1320,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "붙박이장철거비용",
+  "volume": 1320,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경석",
+  "volume": 1320,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "나무심기",
+  "volume": 1290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "우수관트랩",
+  "volume": 1270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "터파기",
+  "volume": 1100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거지원금",
+  "volume": 1100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조뚜껑",
+  "volume": 1040,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "붙박이장철거",
+  "volume": 1010,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "pe배수로",
+  "volume": 950,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기굴착기",
+  "volume": 930,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거비용",
+  "volume": 860,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "얀마미니굴삭기",
+  "volume": 840,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "되메우기",
+  "volume": 840,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인조조경",
+  "volume": 820,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강서구철거",
+  "volume": 810,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니포크레인가격",
+  "volume": 790,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조청소비용",
+  "volume": 780,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경자재",
+  "volume": 780,
+  "region": "",
+  "track": "제외(직접 하려는 검색)",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기가격",
+  "volume": 750,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조설치",
+  "volume": 750,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "볼보굴삭기",
+  "volume": 740,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소나무전지",
+  "volume": 720,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "토목공사",
+  "volume": 700,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "간판철거비용",
+  "volume": 640,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴착기",
+  "volume": 630,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택철거",
+  "volume": 630,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인종류",
+  "volume": 620,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가철거",
+  "volume": 620,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경관리사",
+  "volume": 620,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "석면철거",
+  "volume": 610,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마루철거",
+  "volume": 600,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "실내조경",
+  "volume": 560,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가철거비용",
+  "volume": 550,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "나무전지",
+  "volume": 550,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경업체",
+  "volume": 540,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기렌탈",
+  "volume": 530,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인테리어철거",
+  "volume": 520,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원철거업체",
+  "volume": 510,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "02굴삭기",
+  "volume": 500,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "식당철거",
+  "volume": 490,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대굴삭기",
+  "volume": 470,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기가격",
+  "volume": 460,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조크기",
+  "volume": 460,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양평철거업체",
+  "volume": 455,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남철거",
+  "volume": 440,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울철거",
+  "volume": 440,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대나무인테리어",
+  "volume": 440,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "두산굴삭기",
+  "volume": 430,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "우수관교체",
+  "volume": 430,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕조철거비용",
+  "volume": 430,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "코벨코굴삭기",
+  "volume": 420,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조수리",
+  "volume": 420,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "소나무병충해",
+  "volume": 420,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사무실철거",
+  "volume": 400,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포철거",
+  "volume": 400,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양철거",
+  "volume": 400,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "간판철거",
+  "volume": 390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천에어컨철거",
+  "volume": 390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소형포크레인",
+  "volume": 380,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "얀마굴삭기",
+  "volume": 380,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거견적",
+  "volume": 380,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "frp정화조",
+  "volume": 380,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "볼보포크레인",
+  "volume": 370,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포철거",
+  "volume": 370,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경나무",
+  "volume": 370,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "우수관로",
+  "volume": 370,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조화조경",
+  "volume": 360,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소형굴삭기",
+  "volume": 350,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "3톤미만굴삭기",
+  "volume": 350,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남철거",
+  "volume": 350,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕조철거",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경회사",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "02포크레인",
+  "volume": 330,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "송파철거",
+  "volume": 330,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인철거업체",
+  "volume": 330,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "가벽철거비용",
+  "volume": 330,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경시설물",
+  "volume": 330,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "초미니굴삭기",
+  "volume": 320,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울미니포크레인",
+  "volume": 315,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기버켓",
+  "volume": 310,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "분당철거업체",
+  "volume": 310,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전철거업체",
+  "volume": 310,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "시골집철거비용",
+  "volume": 300,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안철거업체",
+  "volume": 300,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "데코타일철거",
+  "volume": 300,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강마루철거비용",
+  "volume": 300,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "나무월동준비",
+  "volume": 300,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "단독정화조",
+  "volume": 290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "035포크레인",
+  "volume": 290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기실기",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "시흥철거",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강동구철거",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천철거업체",
+  "volume": 280,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "양평철거",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마포구철거업체",
+  "volume": 280,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "실내나무",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소나무영양제",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "춘천포크레인",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아산철거",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물철거",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주택철거비용",
+  "volume": 270,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산철거업체",
+  "volume": 270,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남철거업체",
+  "volume": 270,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥철거",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "텃밭상자",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기임대",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "두산포크레인",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "은평구철거업체",
+  "volume": 260,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "가벽철거",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "송파구철거업체",
+  "volume": 260,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강동구철거업체",
+  "volume": 260,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크래인",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "석축쌓기",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마루철거기계",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "내력벽철거",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조뚜껑교체",
+  "volume": 250,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부철거업체",
+  "volume": 250,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "남양주철거업체",
+  "volume": 250,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동탄철거업체",
+  "volume": 250,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "비내력벽철거",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강화마루철거비용",
+  "volume": 250,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경공사",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "땅파기",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부대토목",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기어태치먼트",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주철거",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마루철거비용",
+  "volume": 240,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천정화조",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농업용굴삭기",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인테리어철거업체",
+  "volume": 230,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "중랑구철거",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광진구철거",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기도광주철거",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기임대",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기부품",
+  "volume": 220,
+  "region": "",
+  "track": "제외(직접 하려는 검색)",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대굴착기",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오수관로",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "폐업철거",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "도봉구철거",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "옥상조경",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조설치비용",
+  "volume": 220,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조가격",
+  "volume": 220,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "035",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기작업",
+  "volume": 215,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농업용미니굴삭기",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강마루철거",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구폐업철거",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남철거업체",
+  "volume": 210,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트철거",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "용산철거",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "송파구철거",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대철거비용",
+  "volume": 210,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남철거업체",
+  "volume": 210,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인02",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경관리",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "분당철거",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "관악구철거",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안마루철거",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다우수관냄새",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경설계",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구보다미니굴삭기",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기종류",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농업용포크레인",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기종류",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "06w",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥평탄화",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인테리어철거비용",
+  "volume": 190,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남구철거",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실철거비용",
+  "volume": 190,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트조경",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경석쌓기",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기가격",
+  "volume": 180,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "관로공사",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "노원구철거",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대철거",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경돌",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조비용",
+  "volume": 180,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부여조경",
+  "volume": 175,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인임대",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기02",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조냄새",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성북구철거",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물철거비용",
+  "volume": 170,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실욕조철거",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포천철거",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경석판매",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경식재",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안나무병원",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기렌탈",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "공투포크레인",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기타이어",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조업체",
+  "volume": 160,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전상가철거",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "군포철거",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택철거업체",
+  "volume": 160,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "토목회사",
+  "volume": 160,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양주미니포크레인",
+  "volume": 155,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인기사",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농지성토",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대포크레인",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "3w굴삭기",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕실철거비용",
+  "volume": 150,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울철거업체",
+  "volume": 150,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동작구철거",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가구철거",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "석면철거비용",
+  "volume": 150,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "옥상텃밭",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기집게",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거업체순위",
+  "volume": 140,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실철거",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영천포크레인",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오산철거",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕실철거",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트철거비용",
+  "volume": 140,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "데코타일철거비용",
+  "volume": 140,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트오수관",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "기초공사",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조공사",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경수판매",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대형나무",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니포크레인임대",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "얀마017",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기실기",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인집게",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기바가지",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "중문철거",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "단독주택철거비용",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "고양시철거",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포철거업체",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거인력",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "관악구철거업체",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천철거업체",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "타일철거",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강화마루철거",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대나무판매",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소나무가지치기",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오수관공사",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "춘천미니포크레인",
+  "volume": 125,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인대여",
+  "volume": 120,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "코벨코017",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기취업",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기지게발",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "카페철거",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트가벽철거",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성철거업체",
+  "volume": 120,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "주유소철거",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가게철거비용",
+  "volume": 120,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기광주철거",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거비지원",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "전원주택조경",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산조경",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경사업",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조수리업체",
+  "volume": 120,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "소나무전정",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평탄화작업",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농막정화조",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소형굴착기",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "히타치굴삭기",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "볼보굴삭기부품",
+  "volume": 110,
+  "region": "",
+  "track": "제외(직접 하려는 검색)",
+  "status": "pending"
+ },
+ {
+  "keyword": "소형굴삭기가격",
+  "volume": 110,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "3톤굴삭기",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴착기가격",
+  "volume": 110,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "06포크레인",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "토목공사비용",
+  "volume": 110,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "양평미니굴삭기렌탈",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "공장철거",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트단지조경",
+  "volume": 105,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기기사",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "06굴삭기",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "유압브레이커",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "얀마035",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구보다굴삭기가격",
+  "volume": 100,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인바가지",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "내부철거",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양철거업체",
+  "volume": 100,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "마포구철거",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "시스템에어컨철거",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양천구철거",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거지원",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조맨홀",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경디자인",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조막힘",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조보수",
+  "volume": 95,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기기사",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "코벨코035",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소형포크레인가격",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "구보다굴삭기부품",
+  "volume": 90,
+  "region": "",
+  "track": "제외(직접 하려는 검색)",
+  "status": "pending"
+ },
+ {
+  "keyword": "초평탄",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "잠실철거",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "폐업철거비용",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "광명철거업체",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "사무실철거비용",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "구로구철거",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주철거업체",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성시철거",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부분철거",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트철거업체",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조관리업체",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산철거업체",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서대문구철거",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구로철거",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "타일철거비용",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "텍스철거",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥철거비용",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경석가격",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "나무비료",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "나무식재",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "플랜트박스조경",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인렌탈",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기제원",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대굴삭기부품",
+  "volume": 80,
+  "region": "",
+  "track": "제외(직접 하려는 검색)",
+  "status": "pending"
+ },
+ {
+  "keyword": "코벨코미니굴삭기",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "6w굴삭기",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기브레이커",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인일대",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "035굴삭기",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인부품",
+  "volume": 80,
+  "region": "",
+  "track": "제외(직접 하려는 검색)",
+  "status": "pending"
+ },
+ {
+  "keyword": "초미니포크레인",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배수로공사",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거원상복구",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "공간철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거전문업체",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "가게철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "식당철거비용",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "컨테이너철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고양시철거업체",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "소상공인철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "노래방철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가구철거업체",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "용산구철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빈집철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "신발장철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부대토목공사",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경인테리어",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주조경",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "나무조경",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조공사비용",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "성토재",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기버켓",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경벽돌",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "017채바가지",
+  "volume": 75,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "석축공사",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인임대료",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "두산굴삭기부품",
+  "volume": 70,
+  "region": "",
+  "track": "제외(직접 하려는 검색)",
+  "status": "pending"
+ },
+ {
+  "keyword": "3w포크레인",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대굴삭기가격",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기규격",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "얀마굴삭기가격",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기뿌레카",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인뿌레카",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "017포크레인",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기사다리",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기리퍼",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "우수관공사",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구아파트철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "여주철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다화단철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "태원종합철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "폐업철거업체",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거견적서",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포구철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거폐기물",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "착한철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배수로청소",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "씽크대철거비용",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경관리업체",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경작업",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "벚꽃나무가격",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인공나무",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인조올리브나무",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "토목시공",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대형포크레인가격",
+  "volume": 65,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "나무굴취기",
+  "volume": 65,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "008포크레인",
+  "volume": 65,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영주철거",
+  "volume": 65,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성시철거업체",
+  "volume": 65,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거닷컴",
+  "volume": 65,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "집철거비용",
+  "volume": 65,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기도조경업체",
+  "volume": 65,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기대여",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니포크레인임대료",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인규격",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기임대",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인임대가격",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "소형브레이커",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "얀마포크레인",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "초소형굴삭기",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기제원",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대형포크레인",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인지게발",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "017굴삭기",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "홍천포크레인",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "초소형포크레인",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "엔진굴착기",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기경광등",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기궤도",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기교육",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사무실철거업체",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수관로공사",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광명시철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "벽지철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부분철거비용",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "옷장철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "종로철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미용실철거비용",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "주택철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사우나철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "불법건축물철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거비",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구리시철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천장철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "카페철거비용",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "주방철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트화단철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "남양주사무실철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "붙박이장철거업체",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "옥상물탱크철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "판넬철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "실내조경식물",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트실내조경",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "우수관수리",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경설계사무소",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대나무조경",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "우수관청소",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조맨홀뚜껑",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "03포크레인",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기노미",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농막정화조설치",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "017회전링크",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "02포크레인가격",
+  "volume": 55,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "02굴삭기가격",
+  "volume": 55,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "구보다미니굴삭기가격",
+  "volume": 55,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "구보다포크레인",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "017뿌레카",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기대바가지",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "병점철거",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "씽크대철거",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가평조경",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "토목공사업체",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인사용료",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니포크레인대여",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기일대",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "08굴삭기",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구보다굴삭기대리점",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "6w포크레인",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "1톤굴삭기",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기임대료",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인비용",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "소형굴착기가격",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기크라샤",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배수로준설",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화재철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거사업",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거공사업체",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화단철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "드레스룸철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천장철거비용",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서초구철거업체",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가철거업체",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "컨테이너철거비용",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가철거원상복구",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "스레트철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거용역",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "데크철거비용",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "간판철거업체",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "미용실철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택상가철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "기계식주차장철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조배관",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경시공",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "벽면조경",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "카페조경",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주택조경",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경수추천",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조공사업체",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조시공",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조설치기준",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "단독주택정화조",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기부품",
+  "volume": 50,
+  "region": "",
+  "track": "제외(직접 하려는 검색)",
+  "status": "pending"
+ },
+ {
+  "keyword": "석축돌",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경시설",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기렌탈",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니포크레인렌탈",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기구직",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기스페어기사",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구보다미니포크레인",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "중국산굴삭기",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구보다017",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "창고철거비용",
+  "volume": 45,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "이사철거",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다텃밭가꾸기",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대우굴삭기",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "타이어식굴삭기",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농업용굴착기",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구보다굴착기",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "얀마굴삭기대리점",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "3톤포크레인",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기트랙",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니포크레인종류",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기어태치먼트",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경주굴삭기",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인버켓",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기채바가지",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기버켓",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "태양광철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물철거업체",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기회전링크",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남사무실철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "매장철거비용",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동두천철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥타일철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "시골집철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거전문",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "병원철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "판교철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "샌드위치판넬철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조적벽철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "송도철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양주시철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "붙박이철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "벽철거비용",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "빈집철거비용",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택마루철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "에폭시철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "테라스조경",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경유지관리",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "전원주택마당조경",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화단조경",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "실내연못",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경재료",
+  "volume": 40,
+  "region": "",
+  "track": "제외(직접 하려는 검색)",
+  "status": "pending"
+ },
+ {
+  "keyword": "향나무전지",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조설치업체",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "나무이식",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포정화조",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "브레이커노미",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "묘지조경",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인작업",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소형포크레인임대",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인수리",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴착기렌탈",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대형굴삭기",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "04굴삭기",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "2톤굴삭기",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "작은포크레인",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기일자리",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기회전집게",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "장롱철거",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "장판철거비용",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거회사",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "방음부스철거",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광명시철거업체",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "오산철거업체",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "촌집철거비용",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "샷시철거",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러철거",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강북구철거업체",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주조경",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "여주조경",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경시설물업체",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인조나무화분",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조화대나무",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실정화조",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경식재공사",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양평정화조",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경석규격",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인017",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니포크레인일대",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기대여",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기판매",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기브레카",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "태양굴삭기",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "06w굴삭기",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기017",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인제원",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기수출",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기임대가격",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기10",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기10",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인035",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니포크레인사용료",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성진브레이커",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "08포크레인",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "저소음브레이커",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영천굴삭기",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기운전",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수관로cctv",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "관로cctv",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "콘크리트철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "매장철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "무허가건물철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주상가철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "음식점철거비용",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "장판철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거작업",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거공사비용",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "온돌마루철거비용",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "점포철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "원상복구철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건축물철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모델하우스철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이천철거업체",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포철거업체",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남시철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천상가철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조교체",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "데크철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구로구철거업체",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "점포철거비",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조청소차",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "육교철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "우수관막힘",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "관로탐지",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "온돌마루철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경석재",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포조경",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "나무뿌리제거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "실내조경업체",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "우수관연결",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "옥천조경",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경건설",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인테리어조경",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경나무종류",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "한들조경",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조방수",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경수목",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안성정화조",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "콘크리트정화조",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주정화조",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "집철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기가위",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기대여",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인소형",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니포크레인집게",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농장용굴삭기",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "타이어굴삭기",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "히타치포크레인",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기뿌레카",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기폐차",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "02굴삭기임대",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "얀마미니포크레인",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기수리",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기부품",
+  "volume": 25,
+  "region": "",
+  "track": "제외(직접 하려는 검색)",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기017",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "논성토",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "두산미니굴삭기",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "순천굴삭기",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기실린더",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기작업등",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기필터",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "코마츠굴삭기",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "석축공사비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "순천포크레인",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경주미니포크레인",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기회전링크",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기쁘레카",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "017집게",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기돌집게",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기이빨",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기바가지",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인실기",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경산굴삭기",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가설건축물철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "공장철거업체",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "샷시철거비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "ubr욕실철거비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "집기철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거단가",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "콘크리트철거비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화단철거비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "가정집철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "장농철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "벽철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트벽철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마루바닥철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영종도철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "유리철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천시철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화환철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "배수로막힘",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "단독주택조경",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "나무관리",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인조경업체",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "남양주조경",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가림막나무",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "제주도조경",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "연못정원",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "나무캐기",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오수관연결",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조기포발생기",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조설치가격",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "농지체류형쉼터",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농지쉼터",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "017굴착기",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기퀵커플러",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대형굴착기",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인업체",
+  "volume": 20,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "히타치미니굴삭기",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농용굴삭기",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인구매",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기오거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기코끼리집게",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "편의점철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사무실가벽철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "헬스장철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "홍대철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천식당철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "병원철거비용",
+  "volume": 20,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안성철거업체",
+  "volume": 20,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "성수동철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안상가철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부시철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥재철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "원주상가철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인조잔디철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "디럭스타일철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마루철거업체",
+  "volume": 20,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니포크레인017",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "실외조경",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사무실조경",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천조경업체",
+  "volume": 20,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "실내조경인테리어",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "야외조경",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경설계회사",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트조경관리",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구조경공사",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "토목업체",
+  "volume": 20,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인공조경",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대나무식재",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "실내대나무",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "실내인조조경",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "플랜트조경",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오수관준설",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니017",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니035",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "충주정화조",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소형굴삭기임대",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기임대단가",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기480",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "휠굴삭기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기단가",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기소형",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영원브레이커",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "두산02굴삭기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "볼보02굴삭기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농사용포크레인",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농사용굴삭기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "1.7톤굴삭기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농장용미니굴삭기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "1톤미만굴삭기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현대02굴삭기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "1톤포크레인",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기매입",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "두산미니포크레인",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴착기임대",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인장비",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기판매",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기구매",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기직거래",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기신차가격",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기구매",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기추천",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기008",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대형굴삭기가격",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "원주미니굴삭기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기기사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기부기사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "008굴삭기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구미굴삭기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대우포크레인",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "1톤굴착기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "얀마미니굴착기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "얀마굴삭기부품",
+  "volume": 15,
+  "region": "",
+  "track": "제외(직접 하려는 검색)",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기시트",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "02브레이커",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기크락샤",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기부속",
+  "volume": 15,
+  "region": "",
+  "track": "제외(직접 하려는 검색)",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기유압펌프",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니포크레인008",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기무게",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "일본굴삭기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기의자",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기버켓핀",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포천굴삭기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴착기알바",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "궤도포크레인",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주굴착기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "석축시공",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인채바가지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기연습",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미니굴삭기교육",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기도철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기도철거업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구굴착기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기면삭기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수관로준설",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "관로준설",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "창고철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "기계철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오수관로공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "위반건축물철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "점포철거업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실타일철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "단독주택철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "담벼락철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동탄상가철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원상가철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트내부철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "폐업철거비",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서산철거업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산아파트철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거문의",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트바닥철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가건물철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "당구장철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "원룸철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "전시철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가벽철거업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산건물철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "pc방철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거공사견적",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "독서실철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "칸막이철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파티션철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빌라철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건축물철거비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성철거공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "매장철거업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "덕양구철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울간판철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "휀스철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "닥트철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "설비철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남시철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "옥상철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "어닝철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사무실가벽철거비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산상가철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트인테리어철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가바닥철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "선반철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "카페트철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택에어컨철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "폐가철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "콘크리트바닥철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "스터디카페철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "에스컬레이터철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가천장철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트천장철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철구조물철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조명철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "원목마루철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천마루철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인마루철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구굴삭기임대",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "015포크레인",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "외부조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "제천포크레인",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "식물조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건축기초공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강화조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경시공업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인나무",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울조경업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물우수관",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주조경업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포조경업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경수구매",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이천조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "연못공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "호텔조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "준공조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "연못시공",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경설계업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "공장조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안성조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "연못조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "제주도조경수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "호남조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마당연못",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "벽조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경꾸미기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조시설",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "산소조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "느티나무전지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "실내조경나무",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "공장정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하수관로cctv조사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조슬러지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "예쁜조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조경전지",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "연못청소",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이끼조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조직관공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "시흥시정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "엘리베이터철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "제천정화조",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "온양조경",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "굴삭기절단기",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ }
+]
