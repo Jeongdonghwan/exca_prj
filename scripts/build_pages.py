@@ -34,6 +34,22 @@ for i, (no, kw, prio, place, parent, unit, word, mod, _vol, slug) in enumerate(r
     pages.append(dict(n=i, no=no, kw=kw, slug=slug, label=place, place=place, city=city, word=word, service=SERVICE[word], mod=mod or '', unit=unit, prio=prio,
                       wave=(i - 1) * 4 // N + 1, parent=parent, sido=sido_of[city]))
 cities = {s: [s] + [c for c in dict.fromkeys(p['city'] for p in pages) if sido_of[c] == s and c != s] for s in SIDO}
+
+# 세종 시험 묶음 — 조합기 글(mode='compose', lib/combo.ts). 글 파일 없이 열린다(사용자 지시 2026-12-14). 세종 + 읍·면 10곳 × 단어 30개
+SJ = ['세종'] + ['세종 ' + x for x in ['조치원읍', '연기면', '연동면', '부강면', '금남면', '장군면', '연서면', '전의면', '전동면', '소정면']]
+SJ_WORDS = ['포크레인', '미니포크레인', '굴삭기', '미니굴삭기', '굴착기', '포크레인 업체', '포크레인 출장', '포크레인 작업', '포크레인 비용',
+            '미니포크레인 업체', '미니포크레인 출장', '미니포크레인 작업', '미니포크레인 비용', '소형포크레인', '017 포크레인', '035 포크레인',
+            '03 포크레인', '06W 포크레인', '철거업체', '철거', '건물철거', '주택철거', '터파기', '배수로공사', '관로공사', '토목공사', '기초공사',
+            '조경공사', '석축', '성토']
+for place in SJ:
+    for w in SJ_WORDS:
+        word, mod = (w, '') if ' ' not in w or w[0].isdigit() else w.split(' ', 1)
+        kw = f'{place} {w}'; slug = kw.replace(' ', '-')
+        assert slug not in seen; seen.add(slug)
+        n = len(pages) + 1
+        pages.append(dict(n=n, no=n, kw=kw, slug=slug, label=place, place=place, city='세종', word=word, service=SERVICE[word], mod=mod,
+                          unit='시·도' if place == '세종' else '읍·면·동', prio=4, wave=1, parent='' if place == '세종' else '세종', sido='세종', mode='compose'))
+SIDO.append('세종'); cities['세종'] = ['세종']
 json.dump({'pages': pages, 'sido': SIDO, 'cities': cities}, open(ROOT / 'data/site-pages.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print('페이지', len(pages), '묶음', dict(Counter(p['wave'] for p in pages)), '단위', dict(Counter(p['unit'] for p in pages)))
 print('분류', dict(Counter(p['service'] for p in pages)), '수식어', dict(Counter(p['mod'] for p in pages)))

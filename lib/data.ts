@@ -7,6 +7,7 @@ import { OPEN_WAVE } from './site';
 export interface Page {
   n: number; no: number; kw: string; slug: string; label: string; place: string; city: string;
   word: string; service: string; mod: string; unit: string; prio: number; wave: number; parent: string; sido: string;
+  mode?: string;   // 'compose' = 조합기 글(lib/combo.ts, 세종 시험 묶음). 없으면 새로 쓴 글(content/pages)
 }
 
 export const ALL_PAGES = pagesData.pages as Page[];
@@ -14,7 +15,7 @@ export const SIDO = pagesData.sido as string[];
 const CITIES = pagesData.cities as Record<string, string[]>;
 // 새로 쓴 글(content/pages/<slug>.json)이 있는 쪽만 연다 — 어느 묶음이든 글 없이는 열지 않는다(composer-patterns §5-7)
 const written = new Set(fs.existsSync(path.join(process.cwd(), 'content', 'pages')) ? fs.readdirSync(path.join(process.cwd(), 'content', 'pages')).map((f) => f.normalize('NFC')) : []);
-export const OPEN_PAGES = ALL_PAGES.filter((p) => p.wave <= OPEN_WAVE && written.has(`${p.slug}.json`));
+export const OPEN_PAGES = ALL_PAGES.filter((p) => p.wave <= OPEN_WAVE && (p.mode === 'compose' || written.has(`${p.slug}.json`)));
 
 export const pagePath = (p: Page) => `/${p.slug}/`;
 export const pageEncodedPath = (p: Page) => `/${encodeURIComponent(p.slug)}/`;

@@ -92,7 +92,7 @@ def main():
         today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).date()
         wave = max(1, status(json.loads((ROOT / 'data' / 'drip.json').read_text(encoding='utf-8')), today)[0])
     written = {f.stem for f in (ROOT / 'content' / 'pages').glob('*.json')}
-    pages = [p for p in data['pages'] if p['wave'] <= wave and p['slug'] in written]  # lib/data.ts OPEN_PAGES 와 같은 조건
+    pages = [p for p in data['pages'] if p['wave'] <= wave and (p.get('mode') == 'compose' or p['slug'] in written)]  # lib/data.ts OPEN_PAGES 와 같은 조건
     cities = sorted({p['city'] for p in pages})
     svc = {'포크레인': '포크레인·굴삭기 출장 작업', '미니포크레인': '미니포크레인 017·035 작업', '철거': '주택·건물 철거 작업',
            '토목·기초': '터파기·기초·토목 작업', '배수로·관로': '배수로·관로 굴착 작업', '조경': '조경·석축 굴착기 작업'}

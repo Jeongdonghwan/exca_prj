@@ -6,6 +6,7 @@ import path from 'path';
 import { Page } from './data';
 import { CONTACT, kwTitle } from './site';
 import { SVC } from './svc';
+import { composed } from './combo';
 
 export { SVC, SVC_ORDER } from './svc';
 
@@ -37,7 +38,7 @@ function describe(p: Page, sub: string): string {
 
 const cache = new Map<string, ReturnType<typeof build>>();
 function build(p: Page) {
-  const w: Written = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content', 'pages', `${p.slug}.json`), 'utf8'));
+  const w: Written = p.mode === 'compose' ? composed(p) : JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content', 'pages', `${p.slug}.json`), 'utf8'));
   const svc = SVC[p.service];
   const facts: [string, string][] = [
     ['작업', svc.one],
