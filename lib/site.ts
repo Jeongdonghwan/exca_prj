@@ -4,7 +4,7 @@
 export const SITE_URL = process.env.SITE_URL || 'https://excavatorhub.kr'; // 사용자 지정 2026-12-13
 export const BRAND = '포크레인';
 export const SITE_NAME = `${BRAND} | 충북·충남·경기·인천 굴착기 출장 작업`;
-export const REGIONS = '충북·충남·경기·인천';
+export const REGIONS = '충북·충남·세종·경기·인천';
 
 export const CONTACT = { phone: '1577-4962' };
 

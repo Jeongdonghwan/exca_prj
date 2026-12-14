@@ -8,7 +8,7 @@ import { photo } from '../../lib/photos';
 import { Actions, IconArrow, JsonLd, PhotoTop } from '../../components/Common';
 
 const TITLE = `${REGIONS} 포크레인·미니포크레인·굴삭기·철거 작업 지역`;
-const DESC = `${REGIONS} 시·군별 포크레인·미니포크레인·굴삭기·철거·터파기 출장 작업 지역. 기사와 장비가 함께 갑니다. 전화 1577-4962`;
+const DESC = `${REGIONS} 시·군별 포크레인·미니포크레인·굴삭기·철거·터파기 출장 작업 지역. 기사와 장비가 함께 갑니다. 1577-4962`;
 export const metadata: Metadata = {
   title: TITLE, description: DESC, alternates: { canonical: '/area/' },
   ...shareMeta('area', `${BRAND} 작업 지역`, { title: TITLE, description: DESC, url: '/area/' }),

@@ -49,7 +49,7 @@ for place in SJ:
         n = len(pages) + 1
         pages.append(dict(n=n, no=n, kw=kw, slug=slug, label=place, place=place, city='세종', word=word, service=SERVICE[word], mod=mod,
                           unit='시·도' if place == '세종' else '읍·면·동', prio=4, wave=1, parent='' if place == '세종' else '세종', sido='세종', mode='compose'))
-SIDO.append('세종'); cities['세종'] = ['세종']
+SIDO.insert(2, '세종'); cities['세종'] = ['세종']
 json.dump({'pages': pages, 'sido': SIDO, 'cities': cities}, open(ROOT / 'data/site-pages.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print('페이지', len(pages), '묶음', dict(Counter(p['wave'] for p in pages)), '단위', dict(Counter(p['unit'] for p in pages)))
 print('분류', dict(Counter(p['service'] for p in pages)), '수식어', dict(Counter(p['mod'] for p in pages)))

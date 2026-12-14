@@ -16,7 +16,7 @@ const HOME_DESC = `${REGIONS} 포크레인·미니포크레인·굴삭기 출장
 export const homeMetadata: Metadata = {
   title: HOME_TITLE,
   description: HOME_DESC,
-  keywords: ['포크레인', '미니포크레인', '굴삭기', '터파기', '철거', '배수로', '관로', '조경', '충북', '충남', '경기', '인천', '청주', '천안'].join(', '),
+  keywords: ['포크레인', '미니포크레인', '굴삭기', '터파기', '철거', '배수로', '관로', '조경', '충북', '충남', '세종', '경기', '인천', '청주', '천안'].join(', '),
   alternates: { canonical: '/', types: { 'application/rss+xml': '/rss.xml' } },
   ...shareMeta('home', `${BRAND} ${REGIONS} 포크레인·미니포크레인 출장 작업`, { title: HOME_TITLE, description: HOME_DESC, url: '/' }),
 };

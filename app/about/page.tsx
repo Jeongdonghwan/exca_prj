@@ -6,8 +6,8 @@ import { SVC, SVC_ORDER, EQUIP } from '../../lib/svc';
 import { PHOTOS, photo } from '../../lib/photos';
 import { Actions, JsonLd, PhotoTop } from '../../components/Common';
 
-const TITLE = `${BRAND} 소개 | ${REGIONS} 미니포크레인·굴삭기 출장 작업`;
-const DESC = `${BRAND}은 ${REGIONS}에서 미니포크레인 017·035, 포크레인 03LC·03W·06W 로 출장 작업을 합니다. 전화 ${CONTACT.phone}`;
+const TITLE = `${BRAND} 소개 | ${REGIONS} 미니포크레인·굴삭기 출장`;
+const DESC = `${BRAND}은 ${REGIONS}에서 미니포크레인 017·035, 포크레인 03LC·03W·06W 로 출장 작업을 합니다. ${CONTACT.phone}`;
 export const metadata: Metadata = {
   title: TITLE, description: DESC, alternates: { canonical: '/about/' },
   ...shareMeta('home', `${BRAND} 소개`, { title: TITLE, description: DESC, url: '/about/' }),
