@@ -114,7 +114,6 @@ export function Home() {
           <div className="mosaic">
             {['p01', 'p06', 'p07', 'p08', 'p04'].map((id) => <figure key={id} className="mask" data-reveal><Shot p={photo(id)} /></figure>)}
           </div>
-          <p className="note">업체가 보내 준 현장 사진입니다.</p>
         </div>
       </section>
 
