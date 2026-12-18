@@ -57,7 +57,7 @@ export default function ServicePage({ params }: { params: { svc: string } }) {
             <div><dt>하는 일</dt><dd>{s.one}</dd></div>
             <div><dt>장비</dt><dd>{s.gear}</dd></div>
             <div><dt>지역</dt><dd>{REGIONS}</dd></div>
-            <div><dt>비용을 가르는 것</dt><dd>{s.cost}</dd></div>
+            <div><dt>비용이 달라지는 조건</dt><dd>{s.cost}</dd></div>
           </dl>
         </section>
       </div>
