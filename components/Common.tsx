@@ -1,4 +1,4 @@
-// 공통 UI — 이모지 없이 선 아이콘, 각진 버튼. 사진은 public/img 의 작업 예시 사진(출처 CREDITS.json)만 쓴다.
+// 공통 UI — 이모지 없이 선 아이콘, 각진 버튼. 사진은 public/img 의 업체 현장 사진(목록 CREDITS.json)만 쓴다.
 import Link from 'next/link';
 import { BRAND, CONTACT, REGIONS, UPDATED, tel } from '../lib/site';
 import { SVC, SVC_ORDER } from '../lib/svc';
@@ -22,9 +22,9 @@ export const Actions = ({ children }: { children?: React.ReactNode }) => (
   <div className="actions"><Call />{children}</div>
 );
 
-// 사진 — alt 에 "작업 예시 사진"을 붙여 이 업체의 시공 사진처럼 읽히지 않게 한다
+// 사진 — 업체가 준 현장 사진(2026-12-18). 찍은 곳은 확인 안 돼 alt 에 지역을 넣지 않는다
 export const Shot = ({ p, lazy = true, kw }: { p: Photo; lazy?: boolean; kw?: string }) => (
-  <img src={`/img/${p.file}`} alt={`${kw ? `${kw} ` : ''}작업 예시 사진 - ${p.alt}`} width={p.w} height={p.h} loading={lazy ? 'lazy' : undefined} />
+  <img src={`/img/${p.file}`} alt={`${kw ? `${kw} ` : ''}현장 사진 - ${p.alt}`} width={p.w} height={p.h} loading={lazy ? 'lazy' : undefined} />
 );
 export const PhotoTop = ({ photo, children, className = '' }: { photo: Photo; children: React.ReactNode; className?: string }) => (
   <section className={`ptop ${className}`}>
@@ -91,7 +91,7 @@ export const Footer = () => (
         <div><dt>메뉴</dt><dd><Link href="/about/" prefetch={false}>소개</Link> · <Link href="/service/" prefetch={false}>작업 안내</Link> · <Link href="/area/" prefetch={false}>작업 지역</Link> · <Link href="/qna/" prefetch={false}>자주 묻는 질문</Link> · <Link href="/blog/" prefetch={false}>글</Link> · <a href="/rss.xml">RSS</a></dd></div>
       </dl>
     </div>
-    <div className="wrap foot-bottom">© {new Date().getFullYear()} {BRAND} · 최종 수정 <time dateTime={UPDATED}>{UPDATED}</time> · 사진은 작업 예시이며 출처는 <Link href="/about/#credits" prefetch={false}>소개</Link>에 있습니다.</div>
+    <div className="wrap foot-bottom">© {new Date().getFullYear()} {BRAND} · 최종 수정 <time dateTime={UPDATED}>{UPDATED}</time></div>
   </footer>
 );
 

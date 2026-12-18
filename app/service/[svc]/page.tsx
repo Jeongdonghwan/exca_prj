@@ -68,7 +68,7 @@ export default function ServicePage({ params }: { params: { svc: string } }) {
         </article>
 
         {shots.length > 0 && <div className="shots">
-          {shots.map((c) => <figure key={c.id} className="mask" data-reveal><Shot p={c} kw={s.short} /><figcaption>작업 예시 사진 · {c.alt}</figcaption></figure>)}
+          {shots.map((c) => <figure key={c.id} className="mask" data-reveal><Shot p={c} kw={s.short} /><figcaption>현장 사진 · {c.alt}</figcaption></figure>)}
         </div>}
 
         <section className="ray-faq" id="faq">

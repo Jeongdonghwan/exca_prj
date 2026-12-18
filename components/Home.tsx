@@ -1,5 +1,5 @@
-// 메인 — 짙은 히어로(사진 오른쪽) · 장비 5종 · 작업 6종 · 전화 전에 준비할 것(주황 띠) · 작업 예시 사진 · 작업 지역 · 자주 묻는 질문
-// 사실 근거: FACTS.md. 가격·대수·출발지·도착 시간·후기·사례 없음. 사진은 Wikimedia Commons 자유 이용 사진(작업 예시).
+// 메인 — 짙은 히어로(사진 오른쪽) · 장비 5종 · 작업 6종 · 전화 전에 준비할 것(주황 띠) · 현장 사진 · 작업 지역 · 자주 묻는 질문
+// 사실 근거: FACTS.md. 가격·대수·출발지·도착 시간·후기·사례 없음. 사진은 업체 현장 사진(public/img).
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { OPEN_PAGES, SIDO, cityPath, openCities, pagePath, pageEncodedPath } from '../lib/data';
@@ -73,7 +73,7 @@ export function Home() {
                 </li>
               ))}
             </ol>
-            <figure className="fleet-ph mask" data-reveal><Shot p={photo('p02')} /><figcaption>작업 예시 사진 · 미니 굴착기</figcaption></figure>
+            <figure className="fleet-ph mask" data-reveal><Shot p={photo('p02')} /><figcaption>현장 사진 · 미니 굴착기</figcaption></figure>
           </div>
         </div>
       </section>
@@ -110,11 +110,11 @@ export function Home() {
 
       <section className="sec">
         <div className="wrap">
-          <SectionHead no="03" title="굴착기 작업 예시 사진" sub="터파기, 관로, 철거 현장에서 굴착기가 하는 일입니다." />
+          <SectionHead no="03" title="굴착기 작업 현장 사진" sub="터파기, 관로, 철거 현장에서 굴착기가 하는 일입니다." />
           <div className="mosaic">
             {['p01', 'p06', 'p07', 'p08', 'p04'].map((id) => <figure key={id} className="mask" data-reveal><Shot p={photo(id)} /></figure>)}
           </div>
-          <p className="note">작업 예시 사진입니다. <Link href="/about/#credits" prefetch={false}>사진 출처</Link></p>
+          <p className="note">업체가 보내 준 현장 사진입니다.</p>
         </div>
       </section>
 

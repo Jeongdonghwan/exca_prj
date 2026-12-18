@@ -1,4 +1,4 @@
-// 사진 — Wikimedia Commons 에서 받은 자유 이용 사진(public/img/CREDITS.json: 원본 주소·저작자·라이선스). 이 업체가 찍은 사진이 아니라 "작업 예시 사진"으로만 쓴다.
+// 사진 — 업체가 준 현장 사진 12장(2026-12-18, public/img/CREDITS.json: alt·작업 종류 tags). 찍은 곳은 확인 안 됨 — 지역을 붙이지 않는다.
 import credits from '../public/img/CREDITS.json';
 
 export interface Photo { id: string; file: string; alt: string; tags: string[]; w: number; h: number; title: string; source: string; author: string; license: string; licenseUrl: string; changes: string; og: boolean }

@@ -29,7 +29,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   };
 }
 
-// 레이 구조(composer-patterns §5-4·§5-7): 분류 줄 → h1(키워드+수식어) → 설명 → 핵심 요약 → 번호 절 7~8개(한 문단) → 예시 사진 → FAQ → 관련 링크 → 최종 수정
+// 레이 구조(composer-patterns §5-4·§5-7): 분류 줄 → h1(키워드+수식어) → 설명 → 핵심 요약 → 번호 절 7~8개(한 문단) → 현장 사진 → FAQ → 관련 링크 → 최종 수정
 export default function KeywordPage({ params }: { params: { slug: string } }) {
   const p = getPage(params.slug);
   if (!p) notFound();
@@ -91,7 +91,7 @@ export default function KeywordPage({ params }: { params: { slug: string } }) {
 
         <figure className="ray-shot mask" data-reveal>
           <Shot p={shot} kw={p.kw} />
-          <figcaption>작업 예시 사진 · {shot.alt}</figcaption>
+          <figcaption>현장 사진 · {shot.alt}</figcaption>
         </figure>
 
         <section className="ray-faq" id="faq">

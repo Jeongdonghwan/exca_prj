@@ -1,7 +1,7 @@
 """페이지별 og 이미지(1200x630 JPEG) → public/og/<key>.jpg  (home, area, service, qna, blog, area-<시군>, service-<종류>, <키워드 슬러그>, qna-<슬러그>, blog-<글 슬러그>)
    python -I scripts/make_og.py           # 없는 것만 생성
    python -I scripts/make_og.py --force   # 전부 다시
-배경 = 작업 예시 사진 가운데 퍼블릭 도메인·CC0 인 것(public/img/p*.jpg, 출처 CREDITS.json) 어둡게, 글자 = 굵은 한글 키워드.
+배경 = 업체 현장 사진 p01~p05(public/img/p*.jpg) 어둡게, 글자 = 굵은 한글 키워드.
 키워드 페이지는 열린 묶음(OPEN_WAVE, 없으면 data/drip.json 으로 오늘 묶음 계산)이고 글(content/pages/<슬러그>.json)이 있는 것만 만든다.
 Q&A(content/qna)·블로그는 공개일이 지난 것만.
 네이버는 og 이미지를 가운데 정사각형으로 잘라 보여 주므로 글자는 가운데 630px 안쪽에 둔다.
