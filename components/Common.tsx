@@ -51,7 +51,27 @@ export const LogoMark = () => (
   </svg>
 );
 
-const NAV = [['/service/', '작업 안내'], ['/area/', '작업 지역'], ['/qna/', 'Q&A'], ['/about/', '소개']] as const;
+// 상단 메뉴(2026-12-18): 서비스 이름·질문형 칸으로. m = 모바일 줄의 짧은 이름. 가리키는 페이지는 실제로 있는 것만.
+const q = (slug: string) => `/qna/${slug}/`;
+type Nav = { t: string; m: string; h: string; sub?: [string, string][] };
+const NAV: Nav[] = [
+  { t: '포크레인 작업', m: '작업', h: '/service/', sub: SVC_ORDER.map((k) => [SVC[k].name, `/service/${k}/`] as [string, string]) },
+  { t: '장비 고르는 법', m: '장비', h: q('017-035-미니포크레인-차이'), sub: [
+    ['017과 035 미니포크레인 차이', q('017-035-미니포크레인-차이')],
+    ['03LC와 03W 포크레인 차이', q('03LC-03W-포크레인-차이')],
+    ['좁은 대문·골목에 들어가는 장비', q('미니포크레인-좁은-대문-진입')],
+    ['부르기 전에 알려 줄 것', q('포크레인-부르기-전-준비')],
+  ] },
+  { t: '허가·신고 확인', m: '허가', h: q('주택-철거-허가-신고'), sub: [
+    ['주택 철거 허가와 신고', q('주택-철거-허가-신고')],
+    ['건물 일부만 헐 때 신고', q('건물-일부-철거-신고')],
+    ['성토·절토 허가 기준', q('성토-절토-허가-기준')],
+    ['땅 파기 전 가스배관 신고', q('굴착-전-가스배관-신고')],
+  ] },
+  { t: '비용은 왜 다른가요', m: '비용', h: q('포크레인-작업-비용-기준') },
+  { t: '작업 지역', m: '지역', h: '/area/' },
+  { t: '자주 묻는 질문', m: '질문', h: '/qna/' },
+];
 
 export const Header = () => (
   <header className="site-header">
@@ -61,11 +81,11 @@ export const Header = () => (
         <span className="logo-text"><b>{BRAND}</b><small>굴착기 출장 작업</small></span>
       </Link>
       <nav className="nav" aria-label="주 메뉴">
-        {NAV.map(([h, t]) => h !== '/service/' ? <Link key={h} href={h} className="hide-m" prefetch={false}>{t}</Link> : (
-          <div key={h} className="nav-dd hide-m">
-            <Link href={h} prefetch={false}>{t}</Link>
+        {NAV.map((n) => !n.sub ? <Link key={n.h} href={n.h} className="hide-m" prefetch={false}>{n.t}</Link> : (
+          <div key={n.h} className="nav-dd hide-m">
+            <Link href={n.h} prefetch={false}>{n.t}</Link>
             <div className="nav-sub">
-              {SVC_ORDER.map((k) => <Link key={k} href={`/service/${k}/`} prefetch={false}>{SVC[k].name}</Link>)}
+              {n.sub.map(([t, h]) => <Link key={h} href={h} prefetch={false}>{t}</Link>)}
             </div>
           </div>
         ))}
@@ -73,7 +93,7 @@ export const Header = () => (
       </nav>
     </div>
     <nav className="wrap nav-m" aria-label="모바일 메뉴">
-      {NAV.map(([h, t]) => <Link key={h} href={h} prefetch={false}>{t}</Link>)}
+      {NAV.map((n) => <Link key={n.h} href={n.h} prefetch={false}>{n.m}</Link>)}
     </nav>
   </header>
 );
